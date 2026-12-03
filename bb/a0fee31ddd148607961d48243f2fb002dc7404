@@ -1,0 +1,36 @@
+incubating/slack-post-channel/step.yaml
+  h_51acfbafc7319b 54
+  s_6817c802462142::t_bafe193b055126 96
+  s_6817c802462142::t_bbed9097db608e 5
+incubating/slack-post-channel/Dockerfile
+  s_b68c2b6eda477e::t_ce8da605be9b7f 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bba0fee31ddd148607961d48243f2fb002dc7404",
+  "prompts": {},
+  "humans": {
+    "h_51acfbafc7319b": {
+      "author": "vitaliichyrka <vitalii.chyrka@codefresh.io>"
+    }
+  },
+  "sessions": {
+    "s_6817c802462142": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79c19269-a510-4f9c-bf41-584d40c8041e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vitaliichyrka <vitalii.chyrka@codefresh.io>"
+    },
+    "s_b68c2b6eda477e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5a72d405-7d9e-4fe1-9a1c-37d9abf2ce19",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vitaliichyrka <vitalii.chyrka@codefresh.io>"
+    }
+  }
+}
